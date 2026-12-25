@@ -1,0 +1,1 @@
+> **Archived legacy repository.** Replaced by Leap's live OpenAPI 3.1 specification at [www.tryleap.ai/docs/openapi.json](https://www.tryleap.ai/docs/openapi.json) and current [API docs](https://www.tryleap.ai/docs).
